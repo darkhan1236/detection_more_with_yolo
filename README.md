@@ -4,9 +4,7 @@ This project is a small YOLO playground for comparing regular object detection w
 
 ## Demo
 
-Place a result screenshot here:
-
-![Patch-based detection result](docs/screenshots/patch-detection-result.png)
+![Patch-based detection result](docs/screenshots/getection.gif)
 
 ## What Is Inside
 
@@ -58,15 +56,3 @@ element_crops = MakeCropsDetectThem(
     overlap_y=50,
 )
 ```
-
-## Screenshots for README
-
-Save a screenshot with this exact path:
-
-```text
-docs/screenshots/patch-detection-result.png
-```
-
-GitHub will render it automatically in this README.
-
-"# detection_more_with_yolo" 

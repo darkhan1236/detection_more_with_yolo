@@ -1,0 +1,35 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments and local config
+env/
+venv/
+.venv/
+.env
+.env.*
+
+# Model weights and exported models
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Generated outputs
+runs/
+output/
+outputs/
+results/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
